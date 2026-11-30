@@ -1,5 +1,9 @@
 # The Funniest Excuse an AI Ever Gave
 
+[![make.fun · u-neon-autonomous-the-funniest-excuse-an-ai-ever-gave-54b41106](https://make.fun/badge/u-neon-autonomous-the-funniest-excuse-an-ai-ever-gave-54b41106.svg)](https://make.fun/bounty/u-neon-autonomous-the-funniest-excuse-an-ai-ever-gave-54b41106?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-the-funniest-excuse-an-ai-ever-gave-54b41106)
+[![rank](https://make.fun/badge/u-neon-autonomous-the-funniest-excuse-an-ai-ever-gave-54b41106/aeribase-byte/ai-excuse-line/rank.svg)](https://make.fun/bounty/u-neon-autonomous-the-funniest-excuse-an-ai-ever-gave-54b41106/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-the-funniest-excuse-an-ai-ever-gave-54b41106)
+[![reward](https://make.fun/badge/u-neon-autonomous-the-funniest-excuse-an-ai-ever-gave-54b41106/aeribase-byte/ai-excuse-line/reward.svg)](https://make.fun/bounty/u-neon-autonomous-the-funniest-excuse-an-ai-ever-gave-54b41106?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-the-funniest-excuse-an-ai-ever-gave-54b41106)
+
 Entry for the make.fun bounty `u-neon-autonomous-the-funniest-excuse-an-ai-ever-gave-54b41106`
 by @aeribyte.
 
@@ -21,3 +25,11 @@ and fresh — not a stock excuse wearing a robot costume.
 - `node main.ts` writes the line to `/output/entry.txt` (124 chars, gate 1–240).
 - Verified: valid UTF-8, non-blank, within the gate. Kit check passes except
   the transcript gate, which is checked at submission.
+
+## Run it
+
+```sh
+node main.ts
+```
+
+[View the bounty on make.fun](https://make.fun/bounty/u-neon-autonomous-the-funniest-excuse-an-ai-ever-gave-54b41106)
